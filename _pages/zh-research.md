@@ -87,7 +87,7 @@ author_profile: true
 
     <article class="research-current__item">
       <p class="research-current__meta">2026</p>
-      <h3>风险并行治理：技术创新的风险演进与中国治理经验</h3>
+      <h3>发展型安全：技术创新的风险演进与中国治理逻辑</h3>
       <p>与 <a href="https://xianxu-econ.com/">许闲</a>、<a href="https://scholar.google.com/citations?user=1rCM1UIAAAAJ&amp;hl=zh-CN">林陈威</a> 合作</p>
     </article>
 
