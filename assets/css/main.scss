@@ -607,6 +607,22 @@
   margin: clamp(2rem, 7vw, 5rem) auto clamp(3rem, 9vw, 6rem);
   color: #252b33;
 
+  .en-home__photo {
+    width: 100%;
+    margin: 0;
+  }
+
+  .en-home__caption {
+    margin-top: 0.35rem;
+    color: #5f6873;
+    font-family: inherit;
+    font-size: 0.65rem;
+    font-style: italic;
+    line-height: 1.4;
+    text-align: center;
+    white-space: nowrap;
+  }
+
   .en-home__portrait {
     display: block;
     width: 100%;
@@ -666,7 +682,7 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
 
-    .en-home__portrait {
+    .en-home__photo {
       max-width: 9rem;
     }
   }

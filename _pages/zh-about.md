@@ -11,7 +11,10 @@ compact_frame: true
 ---
 
 <div class="en-home">
-  <img class="en-home__portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="王昕彤">
+  <figure class="en-home__photo">
+    <img class="en-home__portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="王昕彤">
+    <figcaption class="en-home__caption" lang="en">Moraine Lake, Canada · 2025</figcaption>
+  </figure>
 
   <div class="en-home__intro">
     <h1>王昕彤</h1>
