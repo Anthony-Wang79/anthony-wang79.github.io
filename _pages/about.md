@@ -3,37 +3,27 @@ permalink: /
 lang: en
 translation_url: /zh/
 seo_title: "Xintong (Anthony) Wang | Fudan University"
-description: "Xintong (Anthony) Wang studies how insurance shapes household responses to health and longevity risks, and the implications for risk protection and welfare."
-keywords: "Xintong Wang, Fudan University, insurance economics, health economics, household finance"
-author_profile: true
+description: "Xintong (Anthony) Wang is a Ph.D. candidate at Fudan University working at the intersection of health economics, insurance economics, and public policy."
+keywords: "Xintong Wang, Fudan University, insurance economics, health economics, public policy"
+layout: splash
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<div class="academic-page home-page">
-  <section class="research-hero" aria-labelledby="home-research-focus">
-    <p class="research-eyebrow">Insurance economics · Health economics · Household finance</p>
-    <h2 id="home-research-focus">Insurance, health, and household welfare</h2>
-    <p class="research-lede">Welcome! My name is Xintong Wang (王昕彤). I am a Ph.D. candidate in Economics at Fudan University.</p>
-    <p class="research-lede">My research lies at the intersection of insurance economics, health economics, and household finance. I study how insurance shapes household responses to health and longevity risks, while examining how information and incentives shape those responses and their implications for welfare.</p>
-    <p class="research-scholar"><a href="{{ '/research/' | relative_url }}">See my research <span aria-hidden="true">↗</span></a></p>
-  </section>
+<div class="en-home">
+  <img class="en-home__portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Xintong (Anthony) Wang">
 
-  <section class="research-section home-featured" aria-labelledby="home-featured-research">
-    <p class="research-eyebrow">Representative research</p>
-
-    <article class="research-paper research-paper--single research-paper--with-cover">
-      <div class="research-paper__main">
-        <p class="research-paper__journal">Journal of Development Economics <span>·</span> 2026</p>
-        <h2 id="home-featured-research">The Impact of Public-Private Partnership Health Plans on Private Insurance</h2>
-        <p class="research-paper__authors">With <a href="https://dh-huiding.github.io/">Hui Ding</a> and <a href="https://xianxu-econ.com/">Xian Xu</a></p>
-        <p class="research-paper__summary">Using evidence from China’s city-customized health plans, this study shows that expanding public-private coverage can also crowd out private insurance purchases and reduce average coverage amounts.</p>
-        <a class="research-paper__link" href="https://doi.org/10.1016/j.jdeveco.2026.103780">View published article <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="research-paper__cover">
-        <img src="{{ '/images/jde-cover.jpg' | relative_url }}" alt="Cover of the Journal of Development Economics" loading="lazy">
-      </figure>
-    </article>
-  </section>
+  <div class="en-home__intro">
+    <h1>{{ site.author.name | escape }}</h1>
+    <p class="en-home__lead">Hi! I am a Ph.D. candidate in economics at Fudan University.</p>
+    <p>I work at the intersection of health economics, insurance economics, and public policy. My research examines how institutional design, with a focus on insurance, shapes economic behavior, market outcomes, and social welfare.</p>
+    <p>My work has been published in the <a href="https://doi.org/10.1016/j.jdeveco.2026.103780"><em>Journal of Development Economics</em></a>.</p>
+    <ul class="en-home__links" aria-label="Academic links and contact">
+      <li><a href="{{ '/assets/CV.pdf' | relative_url }}">CV</a></li>
+      <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
+      <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+    </ul>
+  </div>
 </div>
