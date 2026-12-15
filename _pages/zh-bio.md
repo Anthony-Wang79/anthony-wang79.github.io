@@ -30,7 +30,7 @@ compact_frame: true
   </section>
 
   <section class="en-bio__section" aria-labelledby="bio-honors">
-    <h2 id="bio-honors">荣誉</h2>
+    <h2 id="bio-honors">代表性荣誉</h2>
     <ul class="en-bio__list">
       <li><span>国家奖学金</span><span class="en-bio__date">2026</span></li>
       <li><span>复旦大学学术之星</span><span class="en-bio__date">2026</span></li>
@@ -61,7 +61,7 @@ compact_frame: true
   </section>
 
   <section class="en-bio__section" aria-labelledby="bio-presentations">
-    <h2 id="bio-presentations">部分会议报告</h2>
+    <h2 id="bio-presentations">代表性会议报告</h2>
     <ul class="en-bio__list">
       <li><span>第五届世界风险与保险经济学大会（WRIEC）暨美国风险与保险学会（ARIA）年会 · 加拿大卡尔加里</span><span class="en-bio__date">2025</span></li>
       <li><span>中国留美经济学会（CES）年会 · 中国广州</span><span class="en-bio__date">2025</span></li>
