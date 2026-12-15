@@ -35,7 +35,7 @@ redirect_from:
     <h2 id="bio-honors">Honors</h2>
     <ul class="en-bio__list">
       <li><span>National Scholarship</span><span class="en-bio__date">2026</span></li>
-      <li><span>Academic Star, Fudan</span><span class="en-bio__date">2026</span></li>
+      <li><span>Academic Star, Fudan University</span><span class="en-bio__date">2026</span></li>
       <li><span>Distinguished Graduate of Shanghai</span><span class="en-bio__date">2023</span></li>
     </ul>
   </section>
