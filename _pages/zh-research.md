@@ -32,8 +32,8 @@ compact_frame: true
     <article class="en-research__item">
       <h3><a href="https://link.cnki.net/doi/10.13497/j.cnki.is.2026.05.003">商业健康保险的赔付率悖论与获得感悖论：兼论多层次医疗保障体系的制度衔接路径</a></h3>
       <p class="en-research__meta">与 <a href="https://xianxu-econ.com/">许闲</a> 合作</p>
-      <p class="en-research__meta">《保险研究》 · 2026；人大复印报刊资料《金融与保险》2026年11月全文转载</p>
-      <p class="en-research__coverage">相关报道：<a href="https://mp.weixin.qq.com/s/BhFWwG64ggvvv4E7PKYTnQ">慧保天下</a></p>
+      <p class="en-research__meta">《保险研究》 · 2026</p>
+      <p class="en-research__coverage">人大复印报刊资料《金融与保险》2026年11月全文转载；相关报道：<a href="https://mp.weixin.qq.com/s/BhFWwG64ggvvv4E7PKYTnQ">慧保天下</a></p>
     </article>
   </section>
 
