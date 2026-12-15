@@ -838,6 +838,10 @@
     padding-right: 0.3rem;
   }
 
+  .greedy-nav .visible-links li:first-child > a {
+    font-weight: 400;
+  }
+
   .greedy-nav a {
     margin-inline: 0.65rem;
     font-size: 0.95rem;
@@ -860,6 +864,7 @@
 
   .language-switch__current {
     color: #252b33;
+    font-weight: 400;
   }
 
   .page__footer {
