@@ -895,3 +895,25 @@
     }
   }
 }
+
+html[lang="en"] .site-frame-en {
+  .masthead__menu-item--lg {
+    padding-right: 1.15rem;
+  }
+
+  .greedy-nav li:not(.masthead__menu-item--lg) > a {
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 600px) {
+  html[lang="en"] .site-frame-en {
+    .masthead__menu-item--lg {
+      padding-right: 0.32rem;
+    }
+
+    .greedy-nav li:not(.masthead__menu-item--lg) > a {
+      font-size: 0.73rem;
+    }
+  }
+}
