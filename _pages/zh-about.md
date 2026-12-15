@@ -17,7 +17,7 @@ compact_frame: true
     <h1>王昕彤</h1>
     <p class="en-home__lead">复旦大学经济学院博士研究生（卓博计划）</p>
     <p>我的研究领域包括健康经济学、保险经济学与公共政策，主要关注以保险为代表的制度设计如何影响经济行为、市场结果与社会福利。</p>
-    <p>我的导师是<a href="https://xianxu-econ.com/">许闲</a>教授（现任复旦大学经济学院副院长）</p>
+    <p>我的导师是<a href="https://xianxu-econ.com/">许闲</a>教授（现任复旦大学经济学院副院长）。</p>
     <p>我的研究成果发表于 <em>Journal of Development Economics</em>、《保险研究》等期刊。相关成果曾获 VoxDev、VoxChina 和香樟经济学术圈报道，并被人大复印报刊资料全文转载。</p>
     <ul class="en-home__links" aria-label="学术链接与联系方式">
       <li><a href="{{ '/assets/CV.pdf' | relative_url }}">简历</a></li>
