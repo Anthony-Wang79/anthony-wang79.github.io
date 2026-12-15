@@ -902,8 +902,12 @@ html[lang="zh-CN"] .masthead {
     padding-right: 1.15rem;
   }
 
+  .greedy-nav .masthead__menu-item--lg > a {
+    font-size: 1.02rem;
+  }
+
   .greedy-nav li:not(.masthead__menu-item--lg) > a {
-    font-size: 0.86rem;
+    font-size: 0.93rem;
   }
 }
 
@@ -914,8 +918,12 @@ html[lang="zh-CN"] .masthead {
       padding-right: 0.32rem;
     }
 
+    .greedy-nav .masthead__menu-item--lg > a {
+      font-size: 0.83rem;
+    }
+
     .greedy-nav li:not(.masthead__menu-item--lg) > a {
-      font-size: 0.73rem;
+      font-size: 0.78rem;
     }
   }
 }

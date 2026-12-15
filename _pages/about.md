@@ -2,8 +2,8 @@
 permalink: /
 lang: en
 translation_url: /zh/
-seo_title: "Xintong (Anthony) Wang | Fudan University"
-description: "Xintong (Anthony) Wang is a Ph.D. candidate at Fudan University working at the intersection of health economics, insurance economics, and public policy."
+seo_title: "Xintong Wang | Fudan University"
+description: "Xintong Wang is a Ph.D. candidate at Fudan University working at the intersection of health economics, insurance economics, and public policy."
 keywords: "Xintong Wang, Fudan University, insurance economics, health economics, public policy"
 layout: splash
 author_profile: false
