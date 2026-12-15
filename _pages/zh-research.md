@@ -13,7 +13,7 @@ compact_frame: true
 
 <div class="en-research">
   <h1>研究</h1>
-  <p class="en-research__intro">我的研究聚焦保险制度设计及其经济社会影响，重点考察保障安排如何影响个人决策与市场运行，并从供需两端审视保险制度减轻家庭经济负担、改善健康并增进社会福利的实际成效。此外，我还试图在更广阔的维度探讨风险的演进规律，以及治理体系如何适应风险的变化。</p>
+  <p class="en-research__intro">我的研究聚焦保险制度设计及其经济社会影响，重点考察保障安排如何影响个人决策与市场运行，并从供需两端审视保险制度减轻风险、改善健康并增进社会福利的实际成效。此外，我还试图在更广阔的维度探讨风险的演进规律，以及治理体系如何适应风险的变化。</p>
 
   <section class="en-research__section" aria-labelledby="selected-publication">
     <h2 id="selected-publication">已发表论文</h2>
