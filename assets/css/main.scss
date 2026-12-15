@@ -896,7 +896,8 @@
   }
 }
 
-html[lang="en"] .site-frame-en {
+html[lang="en"] .site-frame-en,
+html[lang="zh-CN"] .masthead {
   .masthead__menu-item--lg {
     padding-right: 1.15rem;
   }
@@ -907,7 +908,8 @@ html[lang="en"] .site-frame-en {
 }
 
 @media (max-width: 600px) {
-  html[lang="en"] .site-frame-en {
+  html[lang="en"] .site-frame-en,
+  html[lang="zh-CN"] .masthead {
     .masthead__menu-item--lg {
       padding-right: 0.32rem;
     }
