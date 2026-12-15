@@ -12,7 +12,7 @@ author_profile: false
 
 <div class="en-research">
   <h1>Research</h1>
-  <p class="en-research__intro">When do insurance policies improve financial protection and health, and why do they sometimes fall short? I study how insurance design shapes what households buy, how they invest in their health, and what insurers offer. These responses can amplify or offset a policy’s intended benefits. For example, expanding government-supported coverage can reduce private insurance purchases. By tracing how households and insurers respond, I aim to identify which features of insurance design can improve welfare.</p>
+  <p class="en-research__intro">Why do insurance policies not always achieve their intended goals for financial protection or health, and how can they be designed to work better? My research starts from the idea that the effects of insurance extend beyond the coverage it provides. Insurance changes the incentives individuals face and the choices they make, while also prompting insurers and other market participants to respond. These responses on the demand and supply sides of the market can amplify or offset a policy’s intended benefits. I study these mechanisms to understand how the design of insurance arrangements can turn policy intentions into meaningful welfare gains.</p>
 
   <section class="en-research__section" aria-labelledby="selected-publication">
     <h2 id="selected-publication">Publications</h2>
