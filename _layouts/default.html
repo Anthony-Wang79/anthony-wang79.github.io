@@ -22,7 +22,7 @@ layout: compress
    <meta http-equiv="Content-Language" content="{{ page.lang | default: site.locale }}">
   </head>
 
-   <body>
+   <body{% unless page.lang == 'zh-CN' %} class="site-frame-en"{% endunless %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -31,8 +31,12 @@ layout: compress
 
     <div class="page__footer">
       <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
+        {% if page.lang == 'zh-CN' %}
+          {% include footer/custom.html %}
+          {% include footer.html %}
+        {% else %}
+          <p class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} Xintong Wang</p>
+        {% endif %}
       </footer>
     </div>
 
