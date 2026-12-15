@@ -13,7 +13,7 @@ compact_frame: true
 
 <div class="en-research">
   <h1>研究</h1>
-  <p class="en-research__intro">旨在加强财务保障或改善健康的保险政策，为何有时未能达到预期目标？怎样设计才能让这些政策更有效？我的研究从一个基本认识出发：保险的影响超出其直接提供的保障。保险会改变个人面临的激励和所作的选择，也会引发保险公司和其他市场参与者的反应。需求端和供给端的这些反应，可能强化也可能抵消政策的预期收益。我研究这些机制，希望理解如何通过改进保险制度设计，将政策目标转化为实际的福利改善。</p>
+  <p class="en-research__intro">我的研究关注保险政策在实际运行中为何有时达不到预期目标，以及如何改进制度设计。保险会改变个人面临的激励和选择，也会影响保险公司和其他市场参与者的决策。这些反应可能放大政策的作用，也可能削弱它。我希望通过理解这些机制，找到更能减轻家庭经济负担、改善健康和增进社会福利的保险制度设计。此外，我还试图探讨风险治理制度如何适应不同技术风险的并存与演变。</p>
 
   <section class="en-research__section" aria-labelledby="selected-publication">
     <h2 id="selected-publication">已发表论文</h2>
@@ -32,7 +32,7 @@ compact_frame: true
     <article class="en-research__item">
       <h3><a href="https://link.cnki.net/doi/10.13497/j.cnki.is.2026.05.003">商业健康保险的赔付率悖论与获得感悖论：兼论多层次医疗保障体系的制度衔接路径</a></h3>
       <p class="en-research__meta">与 <a href="https://xianxu-econ.com/">许闲</a> 合作</p>
-      <p class="en-research__meta">《保险研究》 · 2026</p>
+      <p class="en-research__meta">《保险研究》 · 2026；人大复印报刊资料《金融与保险》2026年11月全文转载</p>
       <p class="en-research__coverage">相关报道：<a href="https://mp.weixin.qq.com/s/BhFWwG64ggvvv4E7PKYTnQ">慧保天下</a></p>
     </article>
   </section>
@@ -43,7 +43,7 @@ compact_frame: true
     <article class="en-research__item" id="working-papers">
       <h3>发展型安全：技术创新的风险演进与中国治理逻辑</h3>
       <p class="en-research__meta">与<a href="https://xianxu-econ.com/">许闲</a>、<a href="https://scholar.google.com/citations?user=1rCM1UIAAAAJ&amp;hl=zh-CN">林陈威</a>合作</p>
-      <p class="en-research__meta">2026</p>
+      <p class="en-research__meta">返修中（R&amp;R） · 2026</p>
     </article>
 
     <article class="en-research__item">
