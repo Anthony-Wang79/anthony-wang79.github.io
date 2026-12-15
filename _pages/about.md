@@ -15,7 +15,7 @@ redirect_from:
 <div class="en-home">
   <figure class="en-home__photo">
     <img class="en-home__portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Xintong Wang">
-    <figcaption class="en-home__caption" lang="en">Moraine Lake, Banff National Park, Canada · 2025</figcaption>
+    <figcaption class="en-home__caption" lang="en">Moraine Lake, Banff National Park, Canada</figcaption>
   </figure>
 
   <div class="en-home__intro">
