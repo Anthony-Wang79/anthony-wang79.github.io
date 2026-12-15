@@ -592,6 +592,11 @@
   }
 }
 
+.en-home,
+.en-bio {
+  font-family: $global-font-family;
+}
+
 .en-home {
   display: grid;
   grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
@@ -792,7 +797,7 @@
     margin: 0;
     padding: 0.38rem 0;
     font-size: 0.9rem;
-    line-height: 1.6;
+    line-height: 1.7;
   }
 
   .en-bio__date {
