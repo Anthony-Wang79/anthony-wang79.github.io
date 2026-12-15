@@ -13,7 +13,7 @@ compact_frame: true
 
 <div class="en-research">
   <h1>研究</h1>
-  <p class="en-research__intro">我的研究关注保险政策在实际运行中为何有时达不到预期目标，以及如何改进制度设计。保险会改变个人面临的激励和选择，也会影响保险公司和其他市场参与者的决策。这些反应可能放大政策的作用，也可能削弱它。我希望通过理解这些机制，找到更能减轻家庭经济负担、改善健康和增进社会福利的保险制度设计。此外，我还试图探讨风险治理制度如何适应不同技术风险的并存与演变。</p>
+  <p class="en-research__intro">我的研究聚焦保险制度设计及其经济社会影响，重点考察保障安排如何影响个人决策与市场运行，并从供需两端审视保险制度减轻家庭经济负担、改善健康并增进社会福利的实际成效。此外，我还试图在更广阔的维度探讨风险的演进规律，以及治理体系如何适应风险的变化。</p>
 
   <section class="en-research__section" aria-labelledby="selected-publication">
     <h2 id="selected-publication">已发表论文</h2>
