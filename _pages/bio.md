@@ -5,7 +5,7 @@ permalink: /bio/
 lang: en
 translation_url: /zh/bio/
 seo_title: "Biography | Xintong Wang"
-description: "Biography, education, honors, teaching experience, conference presentations, and academic service of Xintong (Anthony) Wang."
+description: "Biography, education, honors, teaching experience, conference presentations, and academic service of Xintong Wang."
 keywords: "Xintong Wang, biography, education, Fudan University, CV"
 author_profile: false
 redirect_from:
