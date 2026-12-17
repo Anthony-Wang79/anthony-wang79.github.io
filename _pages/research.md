@@ -4,9 +4,9 @@ title: "Research"
 permalink: /research/
 lang: en
 translation_url: /zh/research/
-seo_title: "Research | Xintong (Anthony) Wang"
-description: "Research on insurance design, household behavior, market responses, and welfare by Xintong Wang."
-keywords: "Xintong Wang, insurance economics, health economics, household finance, research"
+seo_title: "Research | Xintong Wang"
+description: "Research by Xintong Wang."
+keywords: "Xintong Wang, insurance economics, health economics, public policy, research"
 author_profile: false
 ---
 
