@@ -5,8 +5,8 @@ permalink: /zh/research/
 lang: zh-CN
 translation_url: /research/
 seo_title: "研究 | 王昕彤"
-description: "王昕彤关于保险制度设计、经济行为、市场结果与社会福利的研究。"
-keywords: "王昕彤, 保险经济学, 健康经济学, 家庭金融"
+description: "王昕彤的学术研究。"
+keywords: "王昕彤, 保险经济学, 健康经济学, 公共政策"
 author_profile: false
 compact_frame: true
 ---
